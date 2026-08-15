@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse practical desk and office technology by category or keyword.">
+  <title>TechNest — Product Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div>
+        <p class="eyebrow">TechNest / Desk essentials</p>
+        <h1>Useful gear for a better workspace.</h1>
+      </div>
+      <p class="subtitle">A tightly edited collection of practical technology for focused days and cleaner desks.</p>
+    </header>
+
+    <main>
+      <section class="controls" aria-label="Product filters">
+        <label class="search-wrap" for="search-input">
+          <span class="search-label">Search the collection</span>
+          <span class="search-field">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20">
+              <path d="m21 21-4.35-4.35m2.35-5.65a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"/>
+            </svg>
+            <input type="search" id="search-input" class="search-input" placeholder="Try “keyboard” or “USB-C”" autocomplete="off">
+          </span>
+        </label>
+
+        <div>
+          <p class="filter-label">Filter by category</p>
+          <div class="category-filters" id="category-filters" aria-label="Product categories"></div>
+        </div>
+      </section>
+
+      <div class="results-heading">
+        <p id="result-count" class="result-count" aria-live="polite"></p>
+        <button id="clear-filters" class="clear-button" type="button" hidden>Clear filters</button>
+      </div>
+
+      <section id="product-grid" class="product-grid" aria-label="Products"></section>
+
+      <section id="empty-state" class="empty-state" hidden>
+        <p class="empty-kicker">Nothing found</p>
+        <h2>Try a broader search.</h2>
+        <p>Check the spelling, choose another category, or clear your filters.</p>
+        <button class="empty-action" type="button">Show all products</button>
+      </section>
+
+      <noscript>
+        <p class="empty-state">JavaScript is required to browse and filter this product gallery.</p>
+      </noscript>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
